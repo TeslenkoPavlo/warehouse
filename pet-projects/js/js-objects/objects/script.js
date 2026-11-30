@@ -129,6 +129,135 @@ alert( obj.for + obj.let + obj.return ); // 6*/
 alert( obj['0'] );
 alert( obj[0] );*/
 
-let obj = {};
+/*let obj = {};
 obj.__proto__ = 5;
-alert( obj.__proto__ ); // [object Object] - значення є об'єктом
+alert( obj.__proto__ ); // [object Object] - значення є об'єктом*/
+
+/*let user = {};
+
+alert( user.noSuchProperty === undefined ); // true означає такої властивості немає*/
+
+/*let user = { name: 'Ivan', age: 30 };
+
+// пишемо назву властивості в лапках оскільки без лапок це буде змінна
+alert('age' in user); // true user.age існує
+alert('blabla' in user); // false user.blabla не існує*/
+
+/*let user = { age: 30 };
+
+let key = 'age';
+alert( key in user ); // true властивість key існує*/
+
+/*let obj = {
+    test: undefined
+};
+
+alert( obj.test ); // undefined
+
+alert( 'test' in obj ); // true властивість існує*/
+
+/*for (key in object) {
+    // тіло циклу виконується для кожної властивості об'єкта
+}*/
+
+/*let user = {
+    name: 'Ivan',
+    age: 30,
+    isAdmin: true
+};
+
+for (let key in user) {
+    // ключі
+    alert( key ); // name age isAdmin
+    // значення ключів
+    alert( user[key] ); // Ivan 30 true
+}*/
+
+/*let codes = {
+    '49': 'Germany',
+    '41': 'Switzerland',
+    '44': 'Great Britain',
+    // ...
+    '1': 'the USA'
+};
+
+for (let code in codes) {
+    alert(code); // 1 41 44 49
+}*/
+
+/*let user = {
+    name: 'Ivan',
+    surname: 'Smith'
+};
+user.age = 25; // add the another property
+
+// не цілочислені властивості виводяться в порядку створення
+for (let prop in user) {
+    alert( prop ); // name surname age
+}*/
+
+/*let codes = {
+    '+49': 'Germany',
+    '+41': 'Switzerland',
+    '+44': 'Great Britain',
+    // other ones
+    '+1': 'the USA'
+};
+
+for (let code in codes) {
+    alert( +code ); // 49 41 44 1
+}*/
+
+/*let user = {};
+user.name = 'Ivan';
+user.surname = 'Smith';
+user.name = 'Petro';
+delete user.name;
+
+for (let prop in user) {
+    alert(prop);
+    alert( user[prop] );
+}*/
+
+/*function isEmpty(obj) {
+    for (let key in obj) {
+        return false;
+    }
+    return true;
+}
+
+let schedule = {};
+
+alert( isEmpty(schedule) );
+
+schedule['8:30'] = 'Get up';
+
+alert( isEmpty(schedule) );*/
+
+/*let salaries = {
+    John: 100,
+    Ann: 160,
+    Pate: 130
+};
+
+let sum = 0;
+for (let salary in salaries) {
+    sum += salaries[salary];
+}
+
+alert(sum); // 390*/
+
+function multiplyNumeric(obj) {
+        for (let key in obj) {
+            if (typeof obj[key] == 'number') {
+                obj[key] *= 2;
+            }
+        }
+}
+
+let menu = {
+    width: 200,
+    height: 300,
+    title: 'My menu'
+};
+
