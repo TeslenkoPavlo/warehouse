@@ -509,3 +509,96 @@ main {
     font-size: 10px;
     letter-spacing: -0.3px;
 }
+
+/*--------------------additional-information----------------------*/
+
+.additional-information {
+    display: grid;
+    grid-template-columns: repeat(2, 320px) 440px;
+    gap: 16px;
+}
+
+.chats {
+    margin-top: 24px;
+    background-color: #FFF;
+    border-radius: 16px;
+    padding: 24px;
+}
+
+.chats-wrapper {
+    display: grid;
+    grid-template-rows:
+    minmax(49px, auto)
+    minmax(56px, auto)
+    minmax(17px, auto);
+}
+
+.messages-top {
+    display: grid;
+}
+
+.messages-top h4 {
+    color: #131313;
+    font-size: 20px;
+    letter-spacing: -0.2px;
+}
+
+.messages-top p {
+    color: #454545;
+    font-size: 14px;
+    letter-spacing: -0.3px;
+}
+
+.messages-users {
+    margin-top: 24px;
+    margin-bottom: 62px;
+    display: grid;
+    grid-auto-flow: column;
+    justify-content: start;
+    align-items: start;
+    gap: 8px;
+}
+
+.messages-users div:nth-of-type(1),
+.messages-users div:nth-of-type(2){
+    display: inline-block;
+    background-color: #FFF7E8;
+    border-radius: 16px;
+    padding: 12px;
+}
+
+.messages-users div:nth-of-type(3),
+.messages-users div:nth-of-type(4) {
+    display: inline-block;
+    background: none;
+    border-radius: 16px;
+    padding: 12px;
+}
+
+.additional-messages {
+    display: grid;
+    grid-auto-flow: column;
+    justify-content: start;
+    align-items: start;
+    gap: 4px;
+}
+
+.additional-messages p {
+    color: #734A00;
+    letter-spacing: -0.3px;
+}
+
+.top-states {
+    margin-top: 24px;
+    background-color: #FFF;
+    border-radius: 16px;
+}
+
+.chats-deals {
+    border-radius: 16px;
+    background-color: #FFF;
+    padding: 24px;
+
+    display: grid;
+    gap: 16px;
+}
