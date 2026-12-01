@@ -86,5 +86,32 @@ alert( clone[id] ); // 123*/
 // пошук в глобального реєстру символу ключа та якщо його немає то створить його
 
 // шукаємо в глобальному реєстрі, якщо такого немає символу то він буде створений
-let id = Symbol.for('id');
+/*let id = Symbol.for('id');
 
+// шукаємо знову, але наче в іншій частині коду
+let idAgain = Symbol.for('id');
+
+// як бачимо це 1 і той самий символ
+alert( id === idAgain ); // true*/
+
+/*// можна отримати символ за іменем
+let sym = Symbol.for('name');
+let sym2 = Symbol.for('id');
+
+
+// Symbol.keyFor()
+// отримаємо ім'я за символом
+alert( Symbol.keyFor(sym) ); // name
+alert( Symbol.keyFor(sym2) ); // id*/
+
+/*let globalSymbol = Symbol.for('name');
+let localSymbol = Symbol('name');
+
+// name is global symbol
+alert( Symbol.keyFor(globalSymbol) );
+
+// undefined, not global symbol
+alert( Symbol.keyFor(localSymbol) );
+
+// name
+alert( localSymbol.description );*/
