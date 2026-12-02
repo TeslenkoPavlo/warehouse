@@ -1,0 +1,28 @@
+@media screen and (max-width: 1919px) {
+
+    .wrapper {
+        width: 100%;
+    }
+
+    /*-------------------header-----------------*/
+
+    header {
+        height: auto;
+    }
+
+    .header-wrapper {
+        margin: 34px 0;
+        width: 100%;
+        grid-template-columns: 1fr;
+        grid-auto-flow: row;
+        justify-items: center;
+        gap: 50px;
+    }
+
+    .header-wrapper ul {
+        grid-auto-flow: row;
+    }
+
+    /*---------------------hero-section--------------*/
+
+}

@@ -1,0 +1,73 @@
+@import url('https://fonts.googleapis.com/css2?family=PT+Sans:ital,wght@0,400;0,700;1,400;1,700&family=PT+Serif:ital,wght@0,400;0,700;1,400;1,700&display=swap');
+
+* {
+    box-sizing: border-box;
+    margin: 0;
+    padding: 0;
+}
+
+body {
+    height: 100vh;
+    font-family: 'PT Serif', sans-serif;
+    font-size: 14px;
+}
+
+.wrapper {
+    width: 1920px;
+}
+
+/*--------------------header---------------------------*/
+
+header {
+    height: 100px;
+    background-color: #FFF;
+    display: grid;
+    place-items: center;
+}
+
+.header-wrapper {
+    margin: 0 auto;
+    width: 1759px;
+    display: grid;
+    grid-auto-flow: column;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.header-wrapper h2 {
+    color: #171717;
+    font-size: 25px;
+    font-weight: 700;
+    letter-spacing: 2.5px;
+}
+
+.header-wrapper ul {
+    display: grid;
+    grid-auto-flow: column;
+    gap: 35px;
+}
+
+.header-wrapper ul li {
+    list-style-type: none;
+}
+
+.header-wrapper ul li a {
+    text-decoration: none;
+    color: #171717;
+}
+
+.header-wrapper ul li:nth-of-type(1) a {
+    color: #C9A96E;
+}
+
+/*---------------------------hero-section--------------------*/
+
+.hero-section {
+    height: 700px;
+    width: 100%;
+    background: url('png/lady.png') no-repeat center / cover fixed;
+}
+
+.hero-section-wrapper {
+
+}
