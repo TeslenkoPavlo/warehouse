@@ -69,5 +69,122 @@ header {
 }
 
 .hero-section-wrapper {
+    height: 700px;
+    width: 1170px;
+    margin: 0 auto;
+    display: grid;
+    justify-items: start;
+    align-content: end;
+}
 
+.hero-section-wrapper div {
+    margin-bottom: 59px;
+    display: grid;
+    grid-auto-flow: column;
+    gap: 10px;
+}
+
+.hero-section-wrapper div p {
+    color: #FFF;
+}
+
+.hero-section-wrapper div p span {
+    color: #B4B4B4;
+    font-weight: 500;
+}
+
+.hero-section-wrapper h6 {
+    color: #FFF;
+    text-transform: uppercase;
+    font-family: 'PT Sans', sans-serif;
+    font-weight: 300;
+    font-size: 14px;
+}
+
+.hero-section-wrapper h3 {
+    margin: 4px 0 10px 0;
+    width: 560px;
+    color: #FFF;
+    font-size: 40px;
+    font-weight: 700;
+    line-height: 50px;
+}
+
+/*-------------------------news------------------*/
+
+.news {
+    height: 3050px;
+    width: 100%;
+    background-color: #FFF;
+}
+
+.news-wrapper {
+    margin: 60px auto 80px auto;
+    width: 1170px;
+    display: grid;
+    grid-auto-flow: column;
+    grid-template-columns: 2fr 1fr;
+    gap: 130px;
+}
+
+.left-news {
+    display: grid;
+    grid-template-columns: repeat(2, minmax(370px, auto));
+    grid-template-rows: repeat(11, minmax(410px, auto));
+    gap: 30px;
+}
+
+.left-news > div {
+    box-shadow: 0 4px 12px rgba(0, 0, 0, 0.1);
+}
+
+@keyframes card-animation {
+    from {
+        transform: scale(1);
+    }
+    to {
+
+    }
+}
+
+.left-news > div > div {
+    padding: 15px 0;
+
+    display: grid;
+    justify-content: center;
+    justify-items: center;
+
+    text-align: center;
+}
+
+.left-news > div > div > h4 {
+    color: #C9A96E;
+    font-family: 'PT Sans', sans-serif;
+    font-size: 12px;
+    font-weight: 300;
+    text-transform: uppercase;
+}
+
+.left-news > div > div > h3 {
+    margin: 4px 0 10px 0;
+    width: 285px;
+    color: #171717;
+    font-size: 20px;
+    line-height: 28px;
+    font-weight: 300;
+}
+
+.left-news > div > div > div {
+    display: grid;
+    grid-auto-flow: column;
+    gap: 10px;
+}
+
+.left-news > div > div > div > p {
+    color: #666;
+    font-size: 12px;
+}
+
+.left-news > div > div > div > p span {
+    color: #B1B1B1;
 }

@@ -25,4 +25,20 @@
 
     /*---------------------hero-section--------------*/
 
+    .hero-section-wrapper {
+        width: 100%;
+        justify-items: center;
+        align-content: center;
+    }
+
+    .hero-section-wrapper div {
+        margin-bottom: 0;
+        grid-auto-flow: row;
+    }
+
+    .hero-section-wrapper h3 {
+        margin: 0 auto;
+        width: 50%;
+        text-align: center;
+    }
 }
