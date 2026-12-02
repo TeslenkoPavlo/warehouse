@@ -429,3 +429,136 @@ header {
 
 /*----------------------right-news-categories-------------*/
 
+.right-news-categories {
+    display: grid;
+    gap: 20px;
+}
+
+.right-categories {
+    width: 270px;
+    height: 50px;
+    border: 1px solid #E5E5E5;
+
+    display: grid;
+    justify-content: center;
+    align-items: center;
+}
+
+.right-categories p {
+    color: #171717;
+    font-size: 16px;
+}
+
+.right-category {
+    display: grid;
+    gap: 15px;
+}
+
+.right-category > div {
+    width: 270px;
+    height: 33px;
+    border-bottom: 1px solid #E5E5E5;
+
+    display: grid;
+    grid-auto-flow: column;
+    justify-content: space-between;
+}
+
+.right-category > div > p,
+.right-category > div > h4 {
+    color: #666;
+    font-weight: 300;
+}
+
+/*------------social-media---------------*/
+
+.right-news-social-media {
+    display: grid;
+    gap: 20px;
+}
+
+.right-social-media {
+    width: 270px;
+    height: 50px;
+    border: 1px solid #E5E5E5;
+
+    display: grid;
+    justify-content: center;
+    align-items: center;
+}
+
+.right-social-media p {
+    color: #171717;
+    font-size: 16px;
+}
+
+.social-items {
+    display: grid;
+    gap: 3px;
+    grid-template-columns: repeat(3, minmax(88px, auto));
+    grid-template-rows: repeat(auto-fit, minmax(88px, auto));
+    grid-auto-rows: minmax(88px, auto);
+}
+
+.social-item {
+    background-color: #F8F9FA;
+    display: grid;
+    gap: 6px;
+    justify-content: center;
+    justify-items: center;
+    align-items: center;
+    align-content: center;
+}
+
+.social-item p {
+    color: #999;
+    font-family: 'PT Sans', sans-serif;
+    font-size: 12px;
+    text-align: center;
+}
+
+.social-item:hover {
+    animation: card-animation 0.5s ease alternate infinite;
+}
+
+/*------------------right-news-tags----------------*/
+
+.right-news-tags {
+    display: grid;
+    gap: 20px;
+}
+
+.news-tags {
+    width: 270px;
+    height: 50px;
+    border: 1px solid #E5E5E5;
+
+    display: grid;
+    justify-content: center;
+    align-items: center;
+}
+
+.news-tags p {
+    color: #171717;
+    font-size: 16px;
+}
+
+.object-tags {
+    width: 270px;
+    display: grid;
+    gap: 10px;
+    grid-template-columns: repeat(3, auto);
+    justify-content: start;
+}
+
+.object-tag {
+    padding: 6px 14px;
+    background-color: #F8F9FA;
+    text-align: center;
+}
+
+.object-tag p {
+    margin: 0;
+    color: #666;
+    font-size: 13px;
+}
