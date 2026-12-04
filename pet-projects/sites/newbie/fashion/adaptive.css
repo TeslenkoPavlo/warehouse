@@ -42,3 +42,49 @@
         text-align: center;
     }
 }
+
+@media screen and (max-width: 1200px) {
+    .news {
+        height: auto;
+    }
+
+    .news-wrapper {
+        width: 100%;
+        padding: 0 15px;
+        grid-auto-flow: row;
+       grid-template-columns: minmax(0, 370px);
+        justify-content: center;
+        gap: 60px;
+    }
+
+    .left-news {
+        grid-template-columns: minmax(0, 1fr);
+    }
+
+    .left-news > div:nth-child(7) > div > p {
+        width: 100%;
+    }
+
+    .left-news > span {
+        width: 100%;
+        height: auto;
+        padding: 15px 10px;
+    }
+
+    .left-news-menu > span:nth-of-type(2) {
+        gap: 12px;
+    }
+
+    .right-news {
+        justify-items: center;
+    }
+
+    .left-news-menu img {
+        width: 4px;
+        height: 8px;
+    }
+
+    .left-news-menu p {
+        font-size: 12px;
+    }
+}
