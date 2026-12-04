@@ -6,12 +6,6 @@
     padding: 0;
 }
 
-img {
-    width: 100%;
-    height: auto;
-    display: block;
-}
-
 body {
     height: 100vh;
     font-family: 'PT Serif', sans-serif;
@@ -139,6 +133,7 @@ header {
     display: grid;
     grid-template-columns: repeat(2, minmax(370px, auto));
     grid-template-rows: repeat(auto-fit, minmax(410px, auto));
+    grid-auto-rows: minmax(410px, auto);
     gap: 30px;
 }
 
@@ -567,4 +562,105 @@ header {
     margin: 0;
     color: #666;
     font-size: 13px;
+}
+
+
+/*------------------------------------follow-our----------------------*/
+
+.follow-our {
+    height: 368px;
+}
+
+.follow-our-wrapper {
+    display: grid;
+    gap: 40px;
+    justify-items: center;
+    align-content: center;
+}
+
+.follow-our-wrapper > h2 {
+    color: #171717;
+    font-size: 24px;
+    font-weight: 300;
+}
+
+.follow-our-wrapper > div {
+    display: grid;
+    gap: 20px;
+    grid-auto-flow: column;
+    grid-template-columns: repeat(6, auto);
+    grid-template-rows: repeat(auto-fit, minmax(300px, auto));
+}
+
+.follow-our-wrapper > div img:hover {
+    animation: card-animation ease 0.5s alternate infinite;
+    cursor: pointer;
+}
+
+/*------------------footer----------------------*/
+
+footer {
+    height: 261px;
+
+    display: grid;
+    justify-content: center;
+}
+
+.footer-wrapper {
+    width: 1170px;
+    display: grid;
+    place-items: center;
+    justify-content: center;
+    align-content: center;
+}
+
+.footer-wrapper > h3 {
+    margin-top: 100px;
+
+    color: #171717;
+    font-size: 25px;
+    font-weight: 700;
+    letter-spacing: 2.5px;
+
+    margin-bottom: 60px;
+}
+
+.footer-wrapper > ul {
+    display: grid;
+    grid-auto-flow: column;
+    gap: 20px;
+}
+
+.footer-wrapper > ul > li {
+    list-style-type: none;
+}
+
+.footer-wrapper > ul > li > a {
+    text-decoration: none;
+
+    color: #666666;
+    font-family: 'PT Sans', sans-serif;
+    font-size: 14px;
+}
+
+.footer-wrapper > div {
+    margin-top: 30px;
+    display: grid;
+    gap: 20px;
+    grid-auto-flow: column;
+}
+
+.footer-wrapper > hr {
+    margin: 40px 0 30px 0;
+    width: 1170px;
+    border: none;
+    border-top: 1px solid #E5E5E5;
+}
+
+.footer-wrapper > p {
+    color: #666666;
+    font-family: 'PT Sans', sans-serif;
+    font-size: 14px;
+
+    margin-bottom: 30px;
 }

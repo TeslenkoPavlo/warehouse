@@ -25,6 +25,10 @@
 
     /*---------------------hero-section--------------*/
 
+    .hero-section {
+        height: auto;
+    }
+
     .hero-section-wrapper {
         width: 100%;
         justify-items: center;
@@ -41,6 +45,46 @@
         width: 50%;
         text-align: center;
     }
+
+    .news {
+        height: auto;
+    }
+
+
+
+    .left-news > div:nth-child(7) > div > p {
+        width: 100%;
+    }
+
+    .left-news > div:nth-child(7) {
+        grid-column: 1 / 1;
+    }
+
+
+        /*--------------------follow-our------------------*/
+    .follow-our {
+        height: auto;
+    }
+
+    .follow-our-wrapper > div {
+        grid-auto-flow: row;
+        grid-template-columns: auto;
+    }
+
+    /*------------------------------footer---------------------*/
+
+    footer {
+        height: auto;
+    }
+
+    .footer-wrapper {
+        width: 100%;
+    }
+
+    .footer-wrapper > hr {
+        width: 100%;
+    }
+
 }
 
 @media screen and (max-width: 1200px) {
@@ -67,7 +111,6 @@
 
     .left-news > span {
         width: 100%;
-        height: auto;
         padding: 15px 10px;
     }
 
@@ -75,8 +118,18 @@
         gap: 12px;
     }
 
+    .left-news > div > img {
+        width: 100%;
+        height: auto;
+    }
+
+    .left-news > div:nth-child(7) {
+        margin-top: 0;
+    }
+
     .right-news {
         justify-items: center;
+        margin-bottom: 20px;
     }
 
     .left-news-menu img {
@@ -87,4 +140,5 @@
     .left-news-menu p {
         font-size: 12px;
     }
+
 }
