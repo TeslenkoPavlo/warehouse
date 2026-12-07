@@ -1,0 +1,142 @@
+@import url('https://fonts.googleapis.com/css2?family=Lato:ital,wght@0,100;0,300;0,400;0,700;0,900;1,100;1,300;1,400;1,700;1,900&family=PT+Sans:ital,wght@0,400;0,700;1,400;1,700&display=swap');
+
+* {
+    box-sizing: border-box;
+    margin: 0;
+    padding: 0;
+}
+
+body {
+    height: 100vh;
+    font-family: 'PT Sans', sans-serif;
+    font-size: 14px;
+    font-weight: 300;
+}
+
+.wrapper {
+    height: 100%;
+    width: 1170px;
+    margin: 0 auto;
+}
+
+/*----------------------header----------------*/
+
+header {
+    height: 90px;
+    background-color: #000;
+}
+
+.header-wrapper {
+    height: 100%;
+    display: grid;
+    grid-auto-flow: column;
+    justify-content: space-between;
+    align-content: center;
+}
+
+/*-----logo-----*/
+
+.logo > h4,
+.logo > p {
+    display: inline-block;
+    color: #FFF;
+    font-family: 'Lato', sans-serif;
+}
+
+.logo > h4 {
+    padding: 3px 5px;
+    border-radius: 3px;
+    background-color: #4A90E2;
+}
+
+/*----------menu--------*/
+
+header ul {
+    display: grid;
+    gap: 20px;
+    grid-auto-flow: column;
+}
+
+header ul li {
+    list-style-type: none;
+}
+
+header ul li a {
+    text-decoration: none;
+    color: #FFF;
+}
+
+/*--------------------hero-section-------------------*/
+
+.hero {
+    height: 666px;
+    padding: 30px 0 75px 0;
+}
+
+.hero-wrapper {
+    display: grid;
+    gap: 28px;
+    grid-template-columns: repeat(3, minmax(370px, auto));
+    grid-template-rows: repeat(2, minmax(265px, auto));
+}
+
+.hero-item {
+    border-radius: 5px;
+}
+
+.hero-item-wrapper {
+    margin: 30px 20px 23px 20px;
+    width: 340px;
+    height: 212px;
+
+    display: grid;
+    justify-items: start;
+    align-content: space-between;
+}
+
+.hero-item:nth-child(1) > .hero-item-wrapper {
+    height: 507px;
+}
+
+.hero-item-wrapper > p {
+    color: #FFF;
+    font-size: 12px;
+    padding: 4px 12px;
+    background-color: #4A90E2;
+    border-radius: 3px;
+}
+
+.hero-item-wrapper > div > h4 {
+    color: #FFF;
+    font-weight: 300;
+}
+
+.hero-item-wrapper > div > h3 {
+    margin-top: 5px;
+    width: 265px;
+    color: #FFF;
+    font-size: 20px;
+    font-weight: 700;
+    line-height: 30px;
+}
+
+.hero-item:nth-child(1) {
+    grid-row: 1 / -1;
+    background: url('png/grey_car_yellow_line.png');
+}
+
+.hero-item:nth-child(2) {
+    background: url('png/yellow_car.png');
+}
+
+.hero-item:nth-child(3) {
+    background: url('png/white_car.png');
+}
+
+.hero-item:nth-child(4) {
+    background: url('png/blue_car.png');
+}
+
+.hero-item:nth-child(5) {
+    background: url('png/old_car.png');
+}
