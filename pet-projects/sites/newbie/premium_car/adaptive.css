@@ -27,4 +27,25 @@
     .hero {
         height: auto;
     }
+
+    .hero-wrapper {
+        grid-template-columns: minmax(auto, 370px);
+        grid-template-rows: repeat(auto-fit, minmax(auto, 265px));
+       justify-content: center;
+    }
+
+    .hero-item {
+        margin: 0 10px;
+    }
+
+    .hero-item:nth-child(1) {
+        height: 560px;
+    }
+
+    /*--------------------main-----------------------------*/
+
+    main {
+        height: auto;
+    }
 }
+

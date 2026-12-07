@@ -84,6 +84,20 @@ header ul li a {
     border-radius: 5px;
 }
 
+.hero-item:hover {
+    cursor: pointer;
+    animation: hero-item-animation 0.5s ease alternate infinite;
+}
+
+@keyframes hero-item-animation {
+    from {
+        transform: scale(1);
+    }
+    to {
+        transform: scale(1.05);
+    }
+}
+
 .hero-item-wrapper {
     margin: 30px 20px 23px 20px;
     width: 340px;
@@ -139,4 +153,114 @@ header ul li a {
 
 .hero-item:nth-child(5) {
     background: url('png/old_car.png');
+}
+
+/*---------------------main-section--------------------------*/
+
+main {
+    height: 3245px;
+}
+
+.wrapper-main {
+    display: grid;
+    gap: 120px;
+    grid-template-columns: 2fr 1fr;
+}
+
+.wrapper-main > div:nth-child(1),
+.wrapper-main > div:nth-child(2) {
+    display: grid;
+    gap: 60px;
+}
+
+.card-car {
+    display: grid;
+    justify-items: center;
+}
+
+.card-car > img {
+    border-radius: 5px;
+}
+
+.card-car > div {
+    width: 730px;
+    box-shadow: 0 4px 12px rgba(0, 0, 0, 0.2);
+    padding: 30px;
+
+    display: grid;
+    gap: 20px;
+    position: relative;
+    top: -130px;
+    background: #FFF;
+    border-radius: 5px;
+}
+
+.card-car > div > p {
+    width: 62px;
+    display: inline-block;
+    color: #FFF;
+    font-size: 12px;
+    background-color: #4A90E2;
+    padding: 4px 12px;
+    border-radius: 3px;
+}
+
+.card-car > div > div > h3 {
+    color: #171717;
+    font-size: 25px;
+    font-weight: 700;
+    line-height: 28px;
+}
+
+.card-car > div > div > h5 {
+    margin: 15px 0;
+    color: #666666;
+    font-style: italic;
+    font-weight: 300;
+}
+
+.card-car > div > div > p {
+    width: 614px;
+    color: #666;
+    line-height: 24px;
+}
+
+.biker {
+    height: 430px;
+    display: grid;
+    gap: 20px;
+}
+
+.biker > img {
+    border-radius: 5px;
+}
+
+.biker > div > h4 {
+    color: #171717;
+    font-size: 18px;
+    font-weight: 700;
+}
+
+.biker > div > h5 {
+    color: #999;
+    font-style: italic;
+    margin: 8px 0 14px 0;
+}
+
+.biker > div > p {
+    color: #666;
+    font-size: 15px;
+    line-height: 25px;
+    padding-bottom: 20px;
+}
+
+.biker > div > button {
+    width: 270px;
+    height: 50px;
+    border: none;
+    border-radius: 5px;
+    background-color: #232323;
+
+    color: #FFF;
+    font-weight: 700;
 }
