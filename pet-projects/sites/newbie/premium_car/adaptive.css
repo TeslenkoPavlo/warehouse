@@ -35,7 +35,7 @@
     }
 
     .hero-item {
-        margin: 0 10px;
+        margin: 0 20px;
     }
 
     .hero-item:nth-child(1) {
@@ -46,6 +46,101 @@
 
     main {
         height: auto;
+    }
+
+    .wrapper-main {
+        gap: 60px;
+        grid-template-columns: 1fr;
+    }
+
+    .wrapper-main > div:nth-child(1) {
+        gap: 60px;
+        justify-items: center;
+    }
+
+    .wrapper-main > div:nth-child(2) {
+        gap: 30px;
+        place-items: center;
+    }
+
+    .card-car {
+        max-width: 365px;
+        padding: 0 20px;
+    }
+
+    .card-car > img {
+        width: 100%;
+        border-radius: 0;
+    }
+
+    .card-car > div {
+        width: 100%;
+        position: relative;
+        top: 0;
+        border-radius: 0;
+    }
+
+    .card-car > div > div > p {
+        width: 100%;
+    }
+
+    .biker > div > p {
+        width: 270px;
+    }
+
+    .tags {
+        width: 270px;
+    }
+
+    .email-newsletter > form > button {
+        margin-bottom: 40px;
+    }
+
+    /*---------------most-popular---------------------*/
+
+    .most-popular {
+        height: auto;
+    }
+
+    .most-popular-wrapper {
+        place-items: center;
+    }
+
+    .most-popular-wrapper > div {
+        grid-auto-flow: row;
+    }
+
+    .most-popular-item:nth-child(4) p {
+        margin-bottom: 60px;
+    }
+
+    /*-------------------------footer-------------------*/
+
+    .footer-top {
+        height: auto;
+    }
+
+    .footer-bottom {
+        height: auto;
+    }
+
+    .footer-top-wrapper {
+        margin: 0 auto;
+        width: 100%;
+        grid-auto-flow: row;
+        justify-content: center;
+        gap: 60px;
+    }
+
+    .footer-bottom-wrapper {
+        grid-auto-flow: row;
+        justify-content: center;
+        justify-items: center;
+        gap: 60px;
+    }
+
+    .footer-bottom-wrapper ul {
+        grid-auto-flow: row;
     }
 }
 
