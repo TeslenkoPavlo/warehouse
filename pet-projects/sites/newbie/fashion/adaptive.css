@@ -1,0 +1,144 @@
+@media screen and (max-width: 1919px) {
+
+    .wrapper {
+        width: 100%;
+    }
+
+    /*-------------------header-----------------*/
+
+    header {
+        height: auto;
+    }
+
+    .header-wrapper {
+        margin: 34px 0;
+        width: 100%;
+        grid-template-columns: 1fr;
+        grid-auto-flow: row;
+        justify-items: center;
+        gap: 50px;
+    }
+
+    .header-wrapper ul {
+        grid-auto-flow: row;
+    }
+
+    /*---------------------hero-section--------------*/
+
+    .hero-section {
+        height: auto;
+    }
+
+    .hero-section-wrapper {
+        width: 100%;
+        justify-items: center;
+        align-content: center;
+    }
+
+    .hero-section-wrapper div {
+        margin-bottom: 0;
+        grid-auto-flow: row;
+    }
+
+    .hero-section-wrapper h3 {
+        margin: 0 auto;
+        width: 50%;
+        text-align: center;
+    }
+
+    .news {
+        height: auto;
+    }
+
+
+
+    .left-news > div:nth-child(7) > div > p {
+        width: 100%;
+    }
+
+    .left-news > div:nth-child(7) {
+        grid-column: 1 / 1;
+    }
+
+
+        /*--------------------follow-our------------------*/
+    .follow-our {
+        height: auto;
+    }
+
+    .follow-our-wrapper > div {
+        grid-auto-flow: row;
+        grid-template-columns: auto;
+    }
+
+    /*------------------------------footer---------------------*/
+
+    footer {
+        height: auto;
+    }
+
+    .footer-wrapper {
+        width: 100%;
+    }
+
+    .footer-wrapper > hr {
+        width: 100%;
+    }
+
+}
+
+@media screen and (max-width: 1200px) {
+    .news {
+        height: auto;
+    }
+
+    .news-wrapper {
+        width: 100%;
+        padding: 0 15px;
+        grid-auto-flow: row;
+       grid-template-columns: minmax(0, 370px);
+        justify-content: center;
+        gap: 60px;
+    }
+
+    .left-news {
+        grid-template-columns: minmax(0, 1fr);
+    }
+
+    .left-news > div:nth-child(7) > div > p {
+        width: 100%;
+    }
+
+    .left-news > span {
+        width: 100%;
+        padding: 15px 10px;
+    }
+
+    .left-news-menu > span:nth-of-type(2) {
+        gap: 12px;
+    }
+
+    .left-news > div > img {
+        width: 100%;
+        height: auto;
+    }
+
+    .left-news > div:nth-child(7) {
+        margin-top: 0;
+    }
+
+    .right-news {
+        justify-items: center;
+        margin-bottom: 20px;
+    }
+
+    .left-news-menu img {
+        width: 4px;
+        height: 8px;
+    }
+
+    .left-news-menu p {
+        font-size: 12px;
+    }
+
+}

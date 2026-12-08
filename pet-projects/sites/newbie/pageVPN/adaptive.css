@@ -1,0 +1,255 @@
+@media screen and (max-width: 1199px) {
+    .wrapper {
+        width: 100%;
+    }
+
+    header {
+        margin-top: 20px;
+        width: 100%;
+        flex-direction: column;
+        justify-content: flex-start;
+        gap: 40px;
+    }
+
+    header nav ul {
+        flex-direction: column;
+        gap: 20px;
+    }
+
+    .sign {
+        flex-direction: column;
+        gap: 10px;
+    }
+
+    .hero-section-wrapper {
+        padding: 0 10px;
+    }
+
+    .hero-section {
+        flex-direction: column;
+    }
+
+    .hero-details {
+        width: auto;
+        padding: 0 20px;
+    }
+
+    .hero-section img {
+        width: 100%;
+        height: 100%;
+        padding: 20px 40px;
+    }
+
+    /*-----statistics--------*/
+
+    .wrapper-statistics {
+        height: auto;
+    }
+
+    .statistics {
+        width: 100%;
+        height: auto;
+        flex-direction: column;
+    }
+
+    .shadow {
+        width: 100%;
+        height: auto;
+    }
+
+    .statistics > div:nth-child(1) {
+        width: 100%;
+        height: auto;
+
+        justify-content: center;
+        flex-direction: column;
+        gap: 10px;
+    }
+
+
+    /*--------wrapper-features-----------*/
+
+    .wrapper-features {
+        height: auto;
+    }
+
+    .features {
+        width: 100%;
+        gap: 65px;
+        flex-direction: column;
+        padding: 0 20px;
+    }
+
+    .details-features h3 {
+        width: 100%;
+    }
+
+    .details-features p {
+        width: 100%;
+    }
+
+    /*--------plan--------*/
+
+    .wrapper-plan {
+        width: 100%;
+        height: auto;
+        padding: 0 20px;
+    }
+
+    .plan > div:nth-child(1) h3 {
+        width: 100%;
+    }
+
+    .plan > div:nth-child(1) p {
+        width: 100%;
+    }
+
+    .plan > div:nth-child(2) {
+        width: 100%;
+        justify-content: center;
+        flex-direction: column;
+        gap: 40px;
+    }
+
+    /*--------------------map-----------------------*/
+
+    .wrapper-map {
+        height: auto;
+
+    }
+
+    .map {
+        gap: 70px;
+        padding: 0 20px;
+    }
+
+    .map-details h3 {
+        width: 100%;
+    }
+
+    .map-details p {
+        width: 100%;
+    }
+
+    .map img {
+        width: 100%;
+        height: auto;
+    }
+
+    /*------------brands----------*/
+
+    .wrapper-brands {
+        height: auto;
+    }
+
+    .brands {
+        padding: 0 20px;
+        width: 100%;
+        justify-content: center;
+        flex-direction: column;
+        gap: 42px;
+    }
+
+    /*----------------------reviews-------------------------*/
+
+    .wrapper-reviews {
+        height: auto;
+        padding: 0 20px;
+    }
+
+    .details-reviews h3 {
+        width: 100%;
+    }
+
+    .details-reviews p {
+        width: 100%;
+    }
+
+    .swiper-reviews {
+        width: 100%;
+        right: 0;
+
+        justify-content: center;
+        flex-direction: column;
+        gap: 30px;
+    }
+
+    .navigation-reviews {
+        width: 100%;
+        justify-content: center;
+        flex-direction: column;
+        gap: 30px;
+    }
+
+    /*-----------------------------footer----------------------*/
+
+    footer {
+        height: auto;
+    }
+
+    .wrapper-footer {
+        padding: 0 20px;
+        height: auto;
+        width: 100%;
+
+        justify-content: center;
+        flex-direction: column;
+        gap: 50px;
+    }
+
+    .wrapper-footer .footer-details {
+        height: auto;
+        width: 100%;
+
+        justify-content: center;
+        flex-direction: column;
+        gap: 50px;
+    }
+
+    .wrapper-footer .footer-details > p:nth-of-type(1) {
+        width: 100%;
+        height: auto;
+    }
+
+    .footer-lists {
+        width: 100%;
+
+        justify-content: center;
+        flex-direction: column;
+        gap: 30px;
+
+        margin-bottom: 20px;
+    }
+
+    .wrapper-footer .subscribe {
+        position: relative;
+        top: 0;
+        width: 100%;
+        height: auto;
+        padding: 20px;
+    }
+
+    .wrapper-footer .subscribe::after {
+        width: 100%;
+        height: auto;
+    }
+
+    .subscribe-wrapper {
+        width: 100%;
+
+        justify-content: center;
+        flex-direction: column;
+        gap: 50px;
+    }
+
+    .subscribe-details {
+        padding: 0 10px;
+        width: 100%;
+    }
+
+    .subscribe-details h3 {
+        width: 100%;
+    }
+
+
+}
