@@ -170,12 +170,13 @@ main {
 .wrapper-main > div:nth-child(1),
 .wrapper-main > div:nth-child(2) {
     display: grid;
-    gap: 60px;
+    gap: 180px;
 }
 
 .card-car {
     display: grid;
     justify-items: center;
+    position: relative;
 }
 
 .card-car > img {
@@ -189,8 +190,8 @@ main {
 
     display: grid;
     gap: 20px;
-    position: relative;
-    top: -130px;
+    position: absolute;
+    top: 315px;
     background: #FFF;
     border-radius: 5px;
 }
@@ -223,6 +224,41 @@ main {
     width: 614px;
     color: #666;
     line-height: 24px;
+}
+
+.number-menu {
+    width: 340px;
+    display: grid;
+    grid-auto-flow: column;
+    gap: 10px;
+}
+
+.number-item {
+    width: 40px;
+    height: 40px;
+    border-radius: 3px;
+    border: 1px solid #E5E5E5;
+
+    display: grid;
+    justify-content: center;
+    align-items: center;
+}
+
+.number-item p {
+    color: #171717;
+    font-size: 16px;
+    line-height: 16px;
+}
+
+.number-item-special {
+    border: none;
+    background-color: #000;
+}
+
+.number-item-special > p {
+    color: #FFF;
+    font-size: 16px;
+    line-height: 16px;
 }
 
 .biker {
