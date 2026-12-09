@@ -109,12 +109,171 @@ alert( num.toString(2) );*/
 /*
 * ми маємо 1.2345 треба отримати 1.23
 * */
-let num = 1.23456;
+// let num = 1.23456;
 // 1.23456 -> 123.456 -> 123 -> 1.23
-alert( Math.round(num * 100) / 100);
+// alert( Math.round(num * 100) / 100);
 
 /*
 * toFixed(n) округляє число до n цифр
 * після точки та повертає рядкове представлення
 * результату
 * */
+/*let num = 12.34;
+alert( num.toFixed(1) ); // '12.3'*/
+
+/*
+* це округлює до найближчого числа подібно до Math.round
+* */
+/*let num = 12.36;
+alert( num.toFixed(1) ); // '12.4'*/
+
+/*
+* toFixed повертає рядок
+* і в кінці можуть додаватися нулі якщо десяткова частина
+* коротша ніж потрібно
+* */
+/*let num = 12.34;
+// додані нулі, щоб зробити рівно 5 цифр
+alert( num.toFixed(5) ); // '12.34000'*/
+
+/*
+* числа в джс представленні в 64 бітному форматі
+* якщо число виходить за рамки 64 біт
+* то повертає Infinity
+* */
+// alert( 1e500 ); // Infinity
+
+// alert( 0.1 + 0.2 == 0.3 ); // false
+
+// alert( 0.1 + 0.2 ); // 0.30000000000000004
+
+// alert( 0.1.toFixed(20) ); // 0.10000000000000000555
+
+/*let sum = 0.1 + 0.2;
+alert( +sum.toFixed(2) ); // '0.30'*/
+
+// alert( (0.1 * 10 + 0.2 * 10) / 100 ); // 0.3
+// alert( (0.28 * 100 + 0.14 * 100) / 100); // 0.4200000000000001
+
+// Привіт! Я число, що збільшується само по собі
+// alert( 9999999999999999 ); // покаже 10000000000000000
+
+// isNaN(value) перевіряє чи значення true
+/*alert( isNaN(NaN) ); // true
+alert( isNaN('str') ); // true*/
+
+/*
+* значення NaN унікальне воно не дорівнює нічому
+* навіть самому собі
+* */
+// alert(NaN === NaN); // false
+
+/*
+* isFinite(value) перетворює аргумент в число
+* і повертає true якщо це звичайне число
+* або false якщо NaN/Infinity/-Infinity
+* */
+/*alert( isFinite('15') ); // true
+alert( isFinite('str') ); // false, is NaN
+alert( isFinite(Infinity) ); // false, is Infinity*/
+
+/*let num = +prompt('Enter a number', '');
+
+// true, якщо ви не видите Infinity, -Infinity, NaN
+alert( isFinite(num) );*/
+
+/*
+* повертає тру якщо тип належить до намбер
+* і має значення NaN
+* у будь-якому іншому випадку повертає false
+* */
+/*alert( Number.isNaN(NaN) ); // true
+alert( Number.isNaN('strt' / 3) ); // true*/
+
+// false тому що це рядок а не число
+// alert( Number.isNaN('str') );
+
+/*
+* true оскільки функція перетворю рядок на число
+* та повертає NaN
+* */
+// alert( isNaN('tsr') );
+
+/*
+* функція повертає true якщо аргумент належить
+* до типу числа і не є NaN/Infinity/-Infinity
+* в інших випадках повертає хибу
+* */
+/*
+alert( Number.isFinite(123) ); // true
+alert( Number.isFinite(Infinity) ); // false
+alert( Number.isFinite(2 / 0) ); // false
+*/
+
+// false тому що це рядок а не число
+/*alert( Number.isFinite('123') );
+
+// true тому що функція перетворює рядок на число
+alert( isFinite('123') );*/
+
+/*
+* аналог ===
+* */
+/*alert( Object.is(NaN, NaN) ); // true
+alert( Object.is(0, -0) ); // false*/
+
+/*
+* parseInt parseFloat повертають число без символів
+* */
+
+/*alert( parseInt('100px') ); // 100
+alert( parseFloat('12.5em') ); // 12.5*/
+
+// 12 тільки частина цілого числа
+/*alert( parseInt('12.3') );
+
+// 12.3 друга крапка зупиняє зчитування
+alert( parseFloat('12.3.4') );*/
+
+/*
+* якщо не вдалося розпарсити то повертає NaN
+* перший символ зупиняє процес
+* */
+// alert( parseInt('a123') ); // NaN
+
+/*
+* parseInt може вказати основу системи числення
+* */
+/*alert( parseInt('0xff', 16) ); // 255
+alert( parseInt('ff', 16) ); // 255*/
+
+// alert( parseInt('2n9c', 36) ); // 123456
+
+// Math.random() повертає випадкове число від 0 до 1, але не 1
+// alert( Math.random() );
+
+/*
+* Math.max(a, b, c...) / Math.min(a, b, c...)
+* повертає найбільше найменьше число
+* з довільною кількістю аргументів
+* */
+// alert( Math.max(3, 5, -10, 0, 1) ); // 5
+
+// alert( Math.min(1, 2) ); // 1
+
+/*
+* Math.pow(n, power)
+* повертає n зведене у ступінь power
+* */
+// alert( Math.pow(2, 3) ); // 8
+
+/*let num_1 = +prompt('1', '');
+let num_2 = +prompt('2', '');
+let sum = num_1 + num_2;
+
+alert( +sum.toFixed(2) );*/
+
+/*let a = +prompt("Перше число?", "");
+let b = +prompt("Друге число?", "");
+
+alert( a + b );*/
