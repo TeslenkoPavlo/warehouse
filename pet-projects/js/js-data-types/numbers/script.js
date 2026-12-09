@@ -277,3 +277,86 @@ alert( +sum.toFixed(2) );*/
 let b = +prompt("Друге число?", "");
 
 alert( a + b );*/
+
+// alert( 1.35.toFixed(1) ); // 1.4
+
+// alert( 6.35.toFixed(1) ); // 6.3
+
+// 6.34999999999999964473
+// alert( 6.35.toFixed(20) );
+
+// 1.35000000000000008882
+// alert( 1.35.toFixed(20) );
+
+/*
+* щоб виправити помилку з округленням
+* треба наблизити його до цілого числа
+* округлення
+* */
+// 63.50000000000000000000
+// alert( (6.35 * 10).toFixed(20) );
+// alert( Math.round(6.35 * 10) / 10 ); // 6.35 -> 63.5 -> 64(округлене) -> 6.4
+
+/*function readNumber() {
+    let num = prompt('number', '');
+
+    if (num == '' || num == null) {
+        return null;
+    }
+
+    while ( !isFinite(num) ) {
+        num = prompt('number', '');
+    }
+
+    return +num;
+}*/
+
+/*function readNumber() {
+    let num;
+
+    do {
+        num = prompt('Write number:', 0);
+    } while ( !isFinite(num) );
+
+    if (num === '' || num === null) return null;
+
+    return +num;
+}
+
+readNumber();
+
+alert(`Read: ${readNumber()}`);*/
+
+// let i = 0;
+// while (i != 10) {
+//     i += 0.2;
+// }
+
+// 0.20000000000000001110
+// console.log( 0.2.toFixed(20) );
+
+/*let i = 0;
+while (i < 11) {
+    i += 0.2;
+    if (i > 9.8 && i < 10.2) alert( i );
+}*/
+
+/*
+* значення не буде дорівнювати 10 тому що
+* дроби не точні із самого початку
+* */
+
+/*function random(min, max) {
+    return min + Math.random() * (max - min);
+}
+
+alert( random(1, 5) );*/
+
+/*
+function randomInteger(min, max) {
+    // тепер rand від (min-0.5) до (max+0.5)
+    let rand = min - 0.5 + Math.random() * (max - min + 1);
+    return Math.round(rand);
+}
+
+alert( randomInteger(1, 3) );*/
