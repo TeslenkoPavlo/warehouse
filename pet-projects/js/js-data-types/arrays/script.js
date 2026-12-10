@@ -76,10 +76,201 @@ console.log(fruits);*/
 console.log( fruits.shift() );
 console.log(fruits);*/
 
-let fruits = [
+/*let fruits = [
     'Orange',
     'Pear'
 ];
 
 fruits.unshift('Apple');
+console.log(fruits);*/
+
+/*let fruits = [
+    'Apple'
+];
+
+fruits.push('Orange', 'Peach');
+fruits.unshift('pineapple', 'Lemon');
+
+console.log( fruits );*/
+
+// let fruits = ['Banana'];
+
+// дві змінні посилаються на масив (масив це також об'єкт)
+/*
+let arr = fruits;
+
+console.log( arr === fruits ); // true
+
+arr.push('Pear');
+
 console.log(fruits);
+*/
+
+/*let fruits =[];
+
+// створюємо властивість, індекс якої набагато перевищує довжину масиву
+fruits[99999] = 5;
+
+// створюємо властивість з довільним ім'ям
+fruits.age = 25;
+
+console.log(fruits);*/
+
+/*let fruits = [
+    'Apple',
+    'Orange',
+    'Plump'
+];
+
+fruits.shift(); // видалити один елемент з початку
+
+fruits.pop();
+
+console.log(fruits);*/
+
+// let arr = ['Apple', 'Orange', 'Pear'];
+
+/*for (let i = 0; i < arr.length; i++) {
+    console.log(arr[i]);
+}*/
+
+/*for (let fruit of arr) {
+    console.log(fruit);
+}*/
+
+/*for (let key in arr) {
+    console.log(arr[key]);
+}*/
+
+/*let fruits = [];
+fruits[123] = 'Apple';
+
+console.log( fruits );*/
+
+/*
+let arr = [];
+console.log(typeof arr);
+*/
+
+/*let arr = [1, 2, 3, 4, 5];
+
+arr.length = 2; // скорочуємо до двох елементів
+console.log(arr); // [1, 2]
+
+arr.length = 5; // повертаємо попередню довжину
+console.log( arr[3] ); // undefied минулі значення вже не відновити*/
+
+// найпростіший спосіб очищення масиву
+/*let arr = [1, 2, 3, 4, 5];
+arr.length = 0;
+console.log(arr);*/
+
+// let arr = new Array('Apple', 'Pear', 'ect');
+
+/*
+* якщо аргумент new Array викликається з одним аргументом
+* а саме числом він створить порожній масив з довжиною
+* яка дорівнює цьому числу
+* */
+/*let arr = new Array(2);
+console.log( arr[0] ); // undefined
+console.log( arr.length ); // length 2*/
+
+/*let matrix = [
+    [1, 2, 3],
+    [4, 5, 6],
+    [7, 8, 9]
+];
+
+console.log( matrix[1][1] ); // 5*/
+
+// toString
+
+/*let arr = [1, 2, 3];
+
+console.log( arr ); // 1 2 3
+console.log( String(arr) === '1,2,3' ); // true*/
+
+// все строкі
+/*console.log( [] + 1 ); // 1
+console.log( [1] + 1 ); // 11
+console.log( [1,2] + 1 ); // 1,21*/
+
+/*console.log( [] == [] ); // false
+console.log( [0] == [0] ); // false*/
+
+/*console.log( 0 == [] ); // true
+console.log( '0' == [] ); // false*/
+
+/*
+let arr = [
+    'Apple',
+    'Orange',
+    'Pear'
+];
+
+for (let i = 0; i < arr.length; i++) {
+    console.log(arr[i]);
+}
+*/
+
+/*
+let fruits = ['Apples', 'Pear', 'Orange'];
+
+let shoppingCart = fruits;
+shoppingCart.push('Banana');
+
+// 4 тому що дві змінні посилаються на один масив
+console.log( fruits.length );
+*/
+
+/*let styles = ['Jazz', 'Blue'];
+console.log(styles.toString());
+styles.push('Rock-in-Roll');
+console.log(styles.toString());
+styles[Math.floor((styles.length - 1) / 2)] = 'Classics';
+console.log(styles.toString());
+styles.shift();
+console.log(styles.toString());
+styles.unshift('Rap', 'Reggae');
+console.log(styles.toString());*/
+
+/*
+let arr = ['a', 'b'];
+
+arr.push(function () {
+    alert( this );
+});
+
+arr[2](); // a,b,function(){...}
+*/
+
+function sumInput() {
+    let arr = [];
+    let itemArray;
+    do {
+        itemArray = prompt('item: ', '');
+
+        if (!Number(itemArray) || '' || itemArray === null || itemArray === undefined) {
+            break;
+        }
+
+        arr.push(itemArray);
+    } while(true);
+
+    /*for (let i = 0; i < arr.length; i++) {
+        if (isFinite(item) || '' || item == null) break;
+
+        let item = prompt('data: ', '');
+        arr[i].push(item);
+    }*/
+
+    let sum;
+    for (let i = 0; i < arr.length; i++) {
+        sum += arr[i];
+    }
+
+    return alert(sum);
+}
+
+sumInput();
