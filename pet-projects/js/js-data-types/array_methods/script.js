@@ -61,3 +61,79 @@ arr.splice(-1, 0, 3, 4);
 
 console.log( arr );*/
 
+/*let arr = [
+    't',
+    'e',
+    's',
+    't'
+];
+
+console.log( arr.slice(1, 3) ); // e, s
+
+console.log( arr.slice(-2) ); // s, t*/
+
+// для створення саме копії масиву:
+/*let arr = ['array'];
+
+let copy_arr = arr.slice();
+
+copy_arr.push('1');
+
+console.log(arr);
+console.log(copy_arr);*/
+
+/*let arr = [1, 2];
+
+// створимо масив з: arr і [3,4]
+console.log( arr.concat([3, 4]) ); // 1, 2, 3, 4
+
+// створимо масив з: arr, [3,4] і [5,6]
+// 1, 2, 3, 4, 5, 6
+console.log( arr.concat([3, 4], [5, 6]) );
+
+// створимо масив з: arr і [3,4], також
+// добавимо значення 5 і 6
+// 1,2,3,4,5,6
+console.log( arr.concat([3, 4], 5, 6) );*/
+
+/*let arr = [1, 2];
+
+let arrayLike = {
+    0: 'something',
+    length: 1
+};
+
+console.log( arr.concat(arrayLike) ); // 1,2,[object Object]*/
+
+/*
+* якщо об'єкт має властивість Symbol.isConcatSpreadable
+* то він обробляється concat як масив замість об'єкта
+* додаються числові властивості
+* для коректності роботи потрібно числові властивості
+* length
+* */
+/*let arr = [1, 2];
+
+let arrayLike = {
+    0: 'something',
+    1: 'else',
+    [Symbol.isConcatSpreadable]: true,
+    length: 2
+};
+
+// 1,2,something,else
+console.log( arr.concat(arrayLike) );*/
+
+/*
+* метод .forEach дозволяє запускати функцію
+* для кожного елемента масиву
+* */
+// для кожного елементу масиву запускається alert()
+
+// ['Bilbo', 'Gandalf', 'Nazgul'].forEach(alert);
+
+['Bilbo', 'Gandalf', 'Nazgul'].forEach( (item, index, array) => {
+    console.log(`${item} має позицію ${index} в масиві ${array}`);
+    }
+
+)
