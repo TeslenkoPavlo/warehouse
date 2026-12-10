@@ -289,6 +289,47 @@ alert( str );*/
 
 // alert( 'Österreich'.localeCompare('Zealand') );
 
-function ucFirst() {
+/*function ucFirst(str) {
+    if (!str) return str;
 
+    return str[0].toUpperCase() + str.slice(1);
 }
+
+console.log(ucFirst(''));*/
+
+/*function checkSpam(str) {
+    let lowerStr = str.toLowerCase();
+
+    return lowerStr.includes('viagra') || lowerStr.includes('xxx');
+}
+
+console.log( checkSpam('buy ViAgRA now') ); // true
+console.log( checkSpam('free xxxxx') ); // true
+console.log( checkSpam('innocent rabbit') ); // false*/
+
+/*function truncate(str, maxlength) {
+    if (str.length > maxlength) {
+        str[str.maxlength + 1] += '.';
+    }
+
+    return str;
+}*/
+
+/*function truncate(str, maxLength) {
+    if (str.length > maxLength) {
+        return str.slice(0, maxLength - 1) + '...';
+    }
+
+    return str;
+}
+
+console.log( truncate('hello', 2) );*/
+
+/*function extractCurrencyValue(str) {
+    return +str.slice(1);
+}
+
+console.log( extractCurrencyValue('$120') === 120 );*/
+
+/*console.log( 'z'.codePointAt(0) ); // 122
+console.log( String.fromCodePoint(90) ); // Z*/
