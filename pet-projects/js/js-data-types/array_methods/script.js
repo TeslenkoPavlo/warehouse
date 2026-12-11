@@ -504,3 +504,51 @@ shuffle(arr);
 shuffle(arr);
 */
 
+/*function getAverageAge(users) {
+    return users.reduce( (prev, user) => prev + user.age, 0 ) / users.length;
+}
+
+let john = { name: 'John', age: 25 };
+let pete = { name: 'Pete', age: 30 };
+let mary = { name: 'Mary', age: 29 };
+
+let arr = [ john, pete,  mary ];
+
+console.log( getAverageAge(arr) ); // (25 + 30 + 29) / 3 = 28*/
+/*
+function unique(arr) {
+    let result = [];
+
+    for (let str of arr) {
+        if ( !result.includes(str) ) {
+            result.push(str);
+        }
+    }
+
+    return result;
+}
+
+let strings = ["Привіт", "Світ", "Привіт", "Світ",
+    "Привіт", "Привіт", "Світ", "Світ", ":-O"
+];
+
+alert( unique(strings) ); // Привіт, Світ, :-O*/
+
+/*function groupById(array) {
+    return array.reduce( (obj, value) => {
+        obj[value.id] = value;
+        return obj;
+    }, {});
+}
+
+let users = [
+    {id: 'Ivan', name: 'Ivan Ivanenko', age: 20},
+    {id: 'Ganna', name: 'Ganna Ivanenko', age: 24},
+    {id: 'Petro', name: 'Petro Petrenko', age: 31},
+];
+
+let userById = groupById(users);
+
+console.log( userById );*/
+
+
