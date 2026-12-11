@@ -63,3 +63,4 @@ if (zero) { // zero true because is object
 str.test = 5;
 
 alert(str.test);*/
+
