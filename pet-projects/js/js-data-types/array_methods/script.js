@@ -315,7 +315,7 @@ console.log(typeof []); // також обʼєкт*/
 /*console.log( Array.isArray([]) ); // true
 console.log( Array.isArray({}) ); // false*/
 
-let army = {
+/*let army = {
     minAge: 18,
     maxAge: 27,
     canJoin(user) {
@@ -330,4 +330,177 @@ let users = [
     {age: 30}
 ];
 
+// знайти користувачів, для яких army.canJoin повертає true
 let solders = users.filter(army.canJoin, army);
+
+alert(soldiers.length); // 2
+alert(soldiers[0].age); // 20
+alert(soldiers[1].age); // 23*/
+
+// ознайомлення з задачами
+
+/*function camelize(str) {
+    return str
+        .split('-') // розбиваємо 'my-long-word'
+                      // на масив елементів ['my', 'long', 'word']
+        .map(
+            // робимо першу літеру велику для всіх елементів
+            // масиву, крім першого
+            // конвертуємо ['my', 'long', 'word'] в
+            // ['my', 'Long', 'Word']
+            (word, index) => index == 0 ? word : word[0].toUpperCase() + word.slice(1)
+        )
+        .join(' '); // зʼєднуємо ['my', 'Long', 'Word'] в 'myLongWord'
+}
+
+camelize("background-color") == 'backgroundColor';
+camelize("list-style-image") == 'listStyleImage';
+camelize("-webkit-transition") == 'WebkitTransition';*/
+
+/*function filterRange(arr, a, b) {
+    return arr.filter( item => (a <= item && item <= b) );
+}
+
+let arr = [5, 3, 8, 1];
+
+let filtered = filterRange(arr, 1, 4);
+
+console.log( filtered ); // 3,1 відфільтровані значення
+
+console.log( arr ); // 5,3,8,1 (не змінюється)*/
+
+/*function filterRangeInPlace(arr, a, b) {
+
+    for (let i = 0; i < arr.length; i++) {
+        let val = arr[i];
+
+        if (val < a || val > b) {
+            arr.splice(i, 1);
+            i--;
+        }
+    }
+}
+
+let arr = [5, 3, 8, 1];
+
+// видаляє всі числа крім тих, що в діапазоні від 1 до 4
+filterRangeInPlace(arr, 1, 4);
+
+console.log( arr ); // [3, 1]*/
+
+/*let arr = [5, 2, 1, -10, 8];
+
+arr.sort((a, b) => b - a);
+
+console.log( arr );*/
+
+/*function copySorted(arr) {
+    return arr.slice().sort();
+}
+
+let arr = ['HTML', 'JavaScript', 'CSS'];
+
+let sorted = copySorted(arr);
+
+console.log( sorted ); // CSS, HTML, JavaScript
+console.log( arr ); // HTML, JavaScript, CSS (без змін)*/
+
+/*function Calculator() {
+
+    this.methods = {
+        '-': (a, b) => a - b,
+        '+': (a, b) => a + b,
+    };
+
+    this.calculate= function(str) {
+
+        let split = str.split(' '),
+            a = +split[0],
+            op = split[1],
+            b = +split[2];
+
+        if ( !this.methods[op] || isNaN(a) || isNaN(b) ) {
+            return NaN;
+        }
+
+        return this.methods[op](a, b);
+    };
+
+    this.addMethod = function(name, func) {
+        this.methods[name] = func;
+    };
+}
+
+let powerCalc = new Calculator;
+powerCalc.addMethod("*", (a, b) => a * b);
+powerCalc.addMethod("/", (a, b) => a / b);
+powerCalc.addMethod("**", (a, b) => a ** b);
+
+let result = powerCalc.calculate("2 ** 3");
+alert( result ); // 8*/
+
+/*let ivan = { name: 'Ivan', age: 25 };
+let petro = { name: 'Petro', age: 30 };
+let mariya = { name: 'Mariya', age: 28 };
+
+let users = [ ivan, petro, mariya ];
+
+let names = users.map(item => item.name);
+
+alert( names ); // Іван, Петро, Марія*/
+
+/*let ivan = {
+    name: 'Ivan',
+    surname: 'Ivanenko',
+    id: 1
+};*/
+
+/*let petro = { name: "Петро", surname: "Петренко", id: 2 };
+let mariya = { name: "Марія", surname: "Мрійко", id: 3 };
+
+let users = [ivan, petro, mariya];
+
+let usersMapped = users.map(user => ({
+    fullName: `${user.name} ${user.surname}`,
+    id: user.id
+}));
+
+console.log( usersMapped[0].id ); // 1
+console.log( usersMapped[0].fullName ); // Ivan Ivanenko*/
+
+/*function sortByAge(arr) {
+    arr.sort((a, b) => a.age - b.age);
+}
+
+let ivan = { name: 'Ivan', age: 25 };
+let petro = { name: 'Petro', age: 30 };
+let mariya = { name: 'Mariya', age: 28 };
+
+let arr = [ petro, ivan, mariya ];
+
+sortByAge(arr);
+
+console.log(arr[0].name); // Ivan
+console.log(arr[1].name); // Mariya
+console.log(arr[2].name); // Petro*/
+
+/*function shuffle(array) {
+   console.log(array.sort( () => Math.random() - 0.5 ));
+}*/
+
+// алгоритм “Тасування Фішера-Єйтса”
+/*
+function shuffle(array) {
+    for (let i = array.length - 1; i > 0; i--) {
+        let j = Math.floor(Math.random() * (i + 1));
+        [array[i], array[j]] = [array[j], array[i]];
+    }
+}
+
+let arr = [1, 2, 3];
+
+shuffle(arr);
+shuffle(arr);
+shuffle(arr);
+*/
+
