@@ -20,3 +20,10 @@ let users = [
     {name: 'artem', age: 12, status: false},
     {name: 'nikita', age: 25, status: true},
 ];
+
+for (let user of users) {
+    console.log('');
+    for (let key in user) {
+        console.log(key, user[key]);
+    }
+}
