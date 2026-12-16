@@ -22,8 +22,8 @@ let users = [
 ];
 
 for (let user of users) {
-    console.log('');
     for (let key in user) {
         console.log(key, user[key]);
     }
+    console.log('');
 }
