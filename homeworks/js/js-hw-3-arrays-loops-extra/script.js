@@ -399,4 +399,61 @@ for (let i = 0; i < arr.length; i++) {
 }
 console.log( +(sum / arr.length).toFixed(2) );*/
 
+/*
+let x = Math.floor( (Math.random() * 10) + 1 );
+let y = Math.floor( (Math.random() * 10) + 1 );
+let z = Math.floor( (Math.random() * 10) + 1 );
+let a = Math.floor( (Math.random() * 10) + 1 );
+let b = Math.floor( (Math.random() * 10) + 1 );
 
+let arr = [x, y, z, a, b];
+
+console.log(arr);
+
+let new_arr = [];
+
+for (let i = 0; i < arr.length; i++) {
+    arr[i] *= 5;
+    new_arr.push(arr[i]);
+}
+
+console.log(new_arr);
+*/
+
+/*const arr = [];
+
+for (let i =  0; i < 5; i++) {
+    arr.push( Math.floor(Math.random() * 10 ) + 1 );
+}
+console.log(arr);
+
+const newArr = [];
+
+for (let i = 0; i < arr.length; i++) {
+    newArr.push(arr[i] * 5);
+}
+console.log(newArr);*/
+
+/*const arr = [1, 2, 3, 4, 5, '6', '7', '8', true, null];
+const new_arr = [];
+
+for (let i = 0; i < arr.length; i++) {
+    if (typeof arr[i] === 'number') {
+        new_arr.push(arr[i]);
+    }
+}
+
+console.log(new_arr);*/
+
+/*const arr = [1, 2, 3, 4, 5, '6', '7', '8', true, null];
+const newArr = [];
+
+for (const item of arr) {
+    if (Number.isFinite(item)) {
+        newArr.push(item);
+    }
+}
+console.log(newArr);
+
+// ще коротший варіант
+console.log( arr.filter(Number.isFinite) );*/
