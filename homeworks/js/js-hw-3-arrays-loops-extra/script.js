@@ -213,51 +213,40 @@ for (const item of arr) {
     }
 }*/
 
-const books = [
+/*const books = [
     {
         title: "Дюна",
         pages: 704,
         authors: [
-            { firstName: "Френк", lastName: "Герберт" }
+            "Френк Герберт"
         ],
         genres: ["Наукова фантастика", "Пригоди"]
     },
     {
         title: "Добрі передвісники",
         pages: 416,
-        authors: [
-            { firstName: "Террі", lastName: "Пратчетт" },
-            { firstName: "Ніл", lastName: "Ґейман" }
-        ],
+        authors: [ "Террі Пратчетт", "Ніл Ґейман"],
         genres: ["Фентезі", "Гумор"]
     },
     {
         title: "Талісман",
         pages: 784,
-        authors: [
-            { firstName: "Стівен", lastName: "Кінг" },
-            { firstName: "Пітер", lastName: "Страуб" }
-        ],
+        authors: [ "Стівен Кінг", "Пітер Страуб"],
         genres: ["Фентезі", "Жахи", "Пригоди"]
     },
     {
         title: "1984",
         pages: 328,
-        authors: [
-            { firstName: "Джордж", lastName: "Орвелл" }
-        ],
+        authors: [ "Джордж Орвелл"],
         genres: ["Антиутопія", "Політична фантастика"]
     },
     {
         title: "Дванадцять стільців",
         pages: 384,
-        authors: [
-            { firstName: "Ілля", lastName: "Ільф" },
-            { firstName: "Євген", lastName: "Петров" }
-        ],
+        authors: ["Ілля Ільф", "Євген Петров"],
         genres: ["Сатира", "Пригоди", "Класика"]
     }
-];
+];*/
 
 /*let bigBook = books[0];
 for (let i = 1; i < books.length; i++) {
@@ -267,5 +256,147 @@ for (let i = 1; i < books.length; i++) {
 }
 console.log(bigBook);*/
 
-const Book = books.reduce((max, book) => (book.pages > max.pages ? book : max));
-console.log(Book.title, Book.pages); // Талісман 784
+/*const Book = books.reduce((max, book) => (book.pages > max.pages ? book : max));
+console.log(Book.title, Book.pages); // Талісман 784*/
+
+/*let maxGenres = 0;
+let topBooks = [];
+
+for (let i = 0; i < books.length; i++) {
+    const count = books[i].genres.length;
+
+    if (count > maxGenres) {
+        maxGenres = count;
+        topBooks = [books[i]];
+    } else if (count === maxGenres) {
+        topBooks.push(books[i]);
+    }
+}
+console.log(topBooks);*/
+
+/*let bigTitle = books[0];
+
+for (let i = 1; i < books.length; i++) {
+    if (books[i].title.length > bigTitle.title.length) {
+        bigTitle = books[i];
+    }
+}
+console.log(bigTitle);*/
+
+/*let longestBooks = books.length > 0 ? [books[0]] : [];
+
+for (let i = 1; i < books.length; i++) {
+    const currentLength = books[i].title.length;
+    const maxLength = longestBooks[0].title.length;
+
+    if (currentLength > maxLength) {
+        longestBooks = [books[i]];
+    } else if (currentLength === maxLength) {
+        longestBooks.push(books[i]);
+    }
+}
+console.log(longestBooks);*/
+
+/*let allTwoAuthors = [];
+
+for (let i = 0; i < books.length; i++) {
+    if (books[i].authors.length === 2) {
+        allTwoAuthors.push(books[i]);
+    }
+}
+console.log(allTwoAuthors);*/
+
+/*let allOneAuthors = [];
+
+for (let i = 0; i < books.length; i++) {
+    if (books[i].authors.length === 1) {
+        allOneAuthors.push(books[i]);
+    }
+}
+console.log(allOneAuthors);*/
+
+/*let arr = [];
+
+for (let i = 0; i < 100; i++) {
+    if (i % 2 === 0) {
+        arr.push(i);
+    }
+}
+console.log(arr, arr.length);*/
+
+/*let arr = [];
+
+for (let i = 2; i <= 100; i += 2) {
+    arr.push(i);
+}
+console.log(arr, arr.length);*/
+
+/*let arr = [];
+
+for (let i = 0; i < 100; i++) {
+    if (i % 2 !== 0) {
+        arr.push(i);
+    }
+}
+console.log(arr, arr.length);*/
+
+/*let arr = [];
+
+for (let i = 1; i <= 100; i += 2) {
+    arr.push(i);
+}
+console.log(arr, arr.length);*/
+
+/*let arr = [];
+
+for (let i = 0; i < 20; i++) {
+    arr.push( Math.floor(Math.random() * 100) );
+}
+console.log(arr);*/
+
+/*let arr = [];
+
+for (let i = 0; i < 20; i++) {
+    arr.push( Math.floor(Math.random() * 725) + 8 );
+}
+console.log(arr);*/
+
+// let arr = [1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13, 14, 15, 16, 17, 18, 19, 20];
+
+/*for (let i = 2; i < arr.length; i += 3) {
+    console.log(arr[i]);
+}*/
+
+/*for (let i = 2; i < arr.length; i += 3) {
+    if (arr[i] % 2 === 0) {
+        console.log(arr[i]);
+    }
+}*/
+
+/*let new_arr = [];
+
+for (let i = 2; i < arr.length; i += 3) {
+    if (arr[i] % 2 === 0) {
+        console.log(arr[i]);
+        new_arr.push(arr[i]);
+    }
+}
+console.log(new_arr);*/
+
+/*let arr = [1, 2, 3, 5, 7, 9, 56, 8, 67];
+
+for (let i = 0; i < arr.length - 1; i++) {
+    if (arr[i + 1] % 2 === 0) {
+        console.log(arr[i]);
+    }
+}*/
+
+/*let arr = [100, 250, 50, 168, 120, 345, 188];
+
+let sum = 0;
+for (let i = 0; i < arr.length; i++) {
+    sum += arr[i];
+}
+console.log( +(sum / arr.length).toFixed(2) );*/
+
+
