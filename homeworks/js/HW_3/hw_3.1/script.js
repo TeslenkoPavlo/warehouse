@@ -134,3 +134,44 @@ let users = [
         }
     }
 ];
+
+document.write(`<div class="users-box">`);
+    document.write(`<table>`);
+        document.write('<caption>Information about users</caption>');
+        document.write(`<thead>
+                                        <tr>
+                                            <th scope="col">ID</th>
+                                            <th scope="col">NAME</th>
+                                            <th scope="col">USERNAME</th>
+                                            <th scope="col">EMAIL</th>
+                                            <th scope="col">PHONE</th>
+                                            <th scope="col">CITY</th>
+                                            <th scope="col">STREET</th>
+                                            <th scope="col">SUITE</th>
+                                            <th scope="col">ZIPCODE</th>
+                                        </tr>
+                                  </thead>`);
+        document.write(`<tbody>`);
+            for (let i = 0; i < users.length; i++) {
+                document.write(`
+                                        <tr>
+                                            <th scope="row">${users[i].id}</th>
+                                            <td>${users[i].name}</td>
+                                            <td>${users[i].username}</td>
+                                            <td>${users[i].email}</td>
+                                            <td>${users[i].phone}</td>
+                                            <td>${users[i].address.city}</td>
+                                            <td>${users[i].address.street}</td>
+                                            <td>${users[i].address.suite}</td>
+                                            <td>${users[i].address.zipcode}</td>
+                                        </tr>
+                                     `);
+            }
+        document.write(`</tbody>`);
+        document.write(`<tfoot>
+                                      <tr>
+                                            <th scope="row" colspan="9">Powered by Pavlo Teslenko</th>
+                                      </tr>
+                                   </tfoot>`);
+    document.write(`</table>`);
+document.write(`</div>`);
