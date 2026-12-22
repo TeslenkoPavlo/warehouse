@@ -487,3 +487,21 @@ while (i < 11) {
     if (i > 9.8 && i < 10.2) alert(i);
 }*/
 
+/*
+* якщо помножити випадкове число від 0...1 на max-min, то інтервал можливих
+* значень збільшується від 0..1 до 0..max-min
+*
+* тепер якщо ми додамо min, можливий інтервал стає від min до max
+*
+* */
+/*function random(min, max) {
+    return min + Math.random() * (max - min);
+}
+
+console.log( random(1, 5) );*/
+
+/*function randomInteger(min, max) {
+    return Math.floor(min + Math.random() * (max + 1 - min) );
+}
+
+console.log( randomInteger(1, 5) );*/
