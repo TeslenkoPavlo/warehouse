@@ -361,3 +361,129 @@ function randomInteger(min, max) {
 }
 
 alert( randomInteger(1, 3) );*/
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+/*------------------------------------------------*/
+
+/*function sumNumbers(num1, num2) {
+    if ( !Number.isFinite(num1) || !Number.isFinite(num2) ) {
+        return 'введіть число';
+    }
+
+    return num1 + num2;
+}
+
+console.log( sumNumbers(1, '2') );
+console.log( sumNumbers('1', '2') );
+console.log( sumNumbers(1, 2) );
+console.log( sumNumbers('fdf', 2) );
+console.log( sumNumbers('fdf', 'fdf') );
+console.log( sumNumbers(1, 'fdf') );*/
+
+/*function numNumbers() {
+    let num1 = +prompt('number 1: ');
+    let num2 = +prompt('number 2: ');
+
+    return num1 + num2;
+}
+
+console.log(numNumbers());*/
+
+// console.log( 6.35.toFixed(1) == 6.3 ); // true
+/*
+alert( 1.35.toFixed(1) ); // 1.4
+
+alert( 6.35.toFixed(1) ); // 6.3*/
+/*
+* в пам'яті числа зберігаються в двійковий код
+* і останній біт округлюється
+* */
+// 6.349999999999999644728632119950
+/*console.log( 6.35.toFixed(30) );
+
+console.log( Math.round(6.35 * 10) / 10 ); // 6.4*/
+
+/*function readNumber() {
+    let num;
+
+    while (isNaN(num)) {
+        num = prompt('number: ');
+
+        if (num === '' || num === null) {
+            return null;
+        }
+    }
+
+    return +num;
+}*/
+
+/*function readNumber() {
+    let num;
+
+    do {
+        num = prompt('number: ');
+
+        if (num === null || num.trim() === '') {
+            return null;
+        }
+    } while (!isFinite(num));
+
+    return +num;
+}
+
+console.log( readNumber() );*/
+
+/*let i = 0;
+while( i != 10) {
+    i += 0.2;
+}*/
+
+/*
+* цикл буде нескінченим тому що дріб 0.2
+* трохи більший і тому сума 0.2 не буде
+* дорівнювати 10 ніколи
+* */
+// 0.200000000000000011102230246252
+// console.log( 0.2.toFixed(30) );
+
+/*
+* рішення
+* */
+
+/*let i = 0;
+while (i !== 100) {
+    i += 2;
+}
+console.log( i / 10);*/
+
+/*let i = 0;
+while (Math.floor( (i * 10) / 10 ) !== 10) {
+    i += 0.2;
+}
+console.log(i);*/
+
+/*let i = 0;
+while (i < 11) {
+    i += 0.2;
+    if (i > 9.8 && i < 10.2) alert(i);
+}*/
+
