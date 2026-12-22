@@ -92,8 +92,10 @@ console.log( parseInt('ff', 16) ); // 255
 console.log( Math.min(12, -5, 0, 48, 7) ); // -5
 console.log( Math.pow(3, 4) ); // 81*/
 
-function randomRange(min, max) {
+/*function randomRange(min, max) {
     return Math.floor(min + Math.random() * (max - min));
 }
 
 console.log( randomRange(10, 20) );
+console.log( randomRange(10, 20) );
+console.log( randomRange(10, 20) );*/
