@@ -372,8 +372,19 @@ console.log(checkSpam("innocent rabbit") === false);*/
 
 /*function truncate(str, maxlength) {
     if (str.length > maxlength) {
-        return str.slice(0, maxlength);
+        return str.slice(0, maxlength - 1) + '...';
+    } else {
+        return str;
     }
 }
 
-console.log( truncate("Що я хотів би розповісти на цю тему:", 20) == "Що я хотів би розпо…")*/
+console.log( truncate('word word', 3) );
+console.log( truncate("Що я хотів би розповісти на цю тему:", 20) == "Що я хотів би розпо…")
+console.log( truncate("Всім привіт!", 20) == "Всім привіт!" );*/
+
+/*function extractCurrencyValue(str) {
+    // return parseInt( str.slice(1) );
+    return +str.slice(1);
+}
+
+console.log( extractCurrencyValue('$120') === 120 );*/
