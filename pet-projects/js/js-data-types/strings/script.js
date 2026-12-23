@@ -333,3 +333,47 @@ console.log( extractCurrencyValue('$120') === 120 );*/
 
 /*console.log( 'z'.codePointAt(0) ); // 122
 console.log( String.fromCodePoint(90) ); // Z*/
+
+/*
+function ucFirst(str) {
+    return str.slice(0, 1).toUpperCase() + str.slice(1);
+}
+*/
+
+/*function ucFirst(str) {
+    if (!str) return str;
+
+    return str[0].toUpperCase() + str.slice(1);
+}*/
+
+// console.log(ucFirst("василь") == "Василь");
+
+/*function checkSpam(str) {
+    if ( str.toLowerCase().includes('viagra') ) {
+        return true;
+    }
+
+    if ( str.toUpperCase().includes('XXX') ) {
+        return true;
+    }
+
+    return false;
+}*/
+
+/*function checkSpam(str) {
+    let lowerStr = str.toLowerCase();
+
+    return lowerStr.includes('viagra') || lowerStr.includes('xxx');
+}
+
+console.log(checkSpam('buy ViAgRA now') === true);
+console.log(checkSpam('free xxxxx') === true);
+console.log(checkSpam("innocent rabbit") === false);*/
+
+/*function truncate(str, maxlength) {
+    if (str.length > maxlength) {
+        return str.slice(0, maxlength);
+    }
+}
+
+console.log( truncate("Що я хотів би розповісти на цю тему:", 20) == "Що я хотів би розпо…")*/
