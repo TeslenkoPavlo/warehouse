@@ -77,3 +77,42 @@ if (str.indexOf('віджет') !== 1) {
 * заданим підрядком
 * */
 
+/*let phrase = "JavaScript — це круто, JavaScript — це сила";
+
+// console.log( phrase.indexOf('JavaScript') ); // 0
+// console.log( phrase.indexOf('JavaScript', 1) ); // 23
+//
+// if ( phrase.indexOf('JavaScript') !== -1 ) {
+//     console.log(phrase.indexOf('JavaScript'));
+// }
+
+/!*
+* тому що метод чутливий до регістра
+* *!/
+console.log( phrase.indexOf('javascript') ); // -1*/
+
+/*let phrase = "JavaScript — це круто, JavaScript — це сила";
+
+console.log( phrase.lastIndexOf('це') ); // 36*/
+
+/*let text = 'раз, два, раз, три, раз';
+let count = 0;
+let pos = 0;
+
+while ((pos = text.indexOf('раз', pos)) !== -1) {
+    count++;
+    console.log(pos);
+    pos += 'раз'.length;
+}
+
+console.log(count); // 3*/
+
+/*let fileName = "report_2026_final.pdf";
+
+console.log(fileName.startsWith('report')); // true
+console.log(fileName.endsWith('.pdf')); // true
+console.log(fileName.includes('2026')); // true
+// з 5 символу немає всього слова report
+console.log(fileName.includes('report', 5)); // false*/
+
+
