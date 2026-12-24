@@ -310,3 +310,80 @@ alert( getMaxSubSum([-2, -1, 1, 2]) ); // 3
 alert( getMaxSubSum([100, -9, 2, -3, 5]) ); // 100
 alert( getMaxSubSum([1, 2, 3]) ); // 6
 alert( getMaxSubSum([-1, -2, -3]) ); // 0*/
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+/*let fruits = ['Apples', 'Pear', 'Orange'];
+
+// масиви це об'єкти вони посилаються на один й той же самий об'єкт
+let shoppingCart = fruits;
+
+shoppingCart.push('Banana');
+
+console.log( fruits.length ); // 4*/
+
+/*let styles = ['Jazz', 'Blues'];
+
+console.log(styles);
+
+styles.push('Rock-n-Roll');
+
+console.log(styles);
+
+styles[Math.floor((styles.length - 1)  / 2)] = 'Classics';
+
+console.log(styles);
+
+ styles.shift(); // Jazz
+
+console.log(styles);
+
+styles.unshift('Rap', 'Reggae');
+
+console.log(styles);*/
+
+/*
+let arr = ['a', 'b'];
+
+arr.push(function () {
+    console.log( this );
+});
+
+arr[2](); // // a,b,function(){...}*/
+
+/*function sumInput() {
+    let arr = [];
+
+    do {
+        let data = prompt('');
+
+        if (data === null || data.trim() === '' || !isFinite(data)) {
+            break;
+        }
+
+        arr.push(+data);
+    } while (true);
+
+    let sum = 0;
+    for (const item of arr) {
+        sum += item;
+    }
+
+    return sum;
+}
+
+console.log( sumInput() );*/
+
+let arr = [1, -2, 3, 4, -9, 6];
+
