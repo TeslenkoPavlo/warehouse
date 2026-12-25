@@ -75,7 +75,7 @@
 
 /*--------------------------------------------------------*/
 
-let rawNames = "Ольга, Андрій, Їжак, Богдан, Єва";
+/*let rawNames = "Ольга, Андрій, Їжак, Богдан, Єва";
 
 let players = [
     { name: "Ольга", score: 120 },
@@ -99,4 +99,19 @@ let formattedPlayers = players.map(
 
 // console.log(formattedPlayers);
 
+let sortedByScore = players.slice();
+
+sortedByScore.sort( (a, b) => b.score - a.score );
+
+// console.log(players);
+// console.log(sortedByScore);
+
+let rawStr = "user-profile-settings";
+
+let arr = rawStr.split('-');
+
+let raw = arr.map( (item, index) =>
+    index > 0 ? item.slice(0, 1).toUpperCase() + item.slice(1) : item ).join('');
+
+console.log(raw);*/
 
