@@ -552,3 +552,63 @@ let userById = groupById(users);
 console.log( userById );*/
 
 
+/*------------------------------------------------------------------------*/
+
+// task 1
+
+/*function camelize(str) {
+    let arr = str.split('-');
+
+    return arr.reduce( (sum, current, index) => {
+        if (index === 0) {
+            return current;
+        }
+        return sum + current[0].toUpperCase() + current.slice(1);
+    }, '');
+}
+
+console.log( camelize('my-short-string') );*/
+
+/*function camelize(str) {
+    return str.split('-') // розбиваємо 'my-long-word' на масив елементів ['my', 'long', 'word']
+        .map(
+            (word, index) => index === 0 ? word : word[0].toUpperCase() + word.slice(1)
+        ).join('');
+}
+
+console.log( camelize('my-short-string') );*/
+
+// task 2
+
+/*function filterRange(arr, a, b) {
+    return arr.filter( item => (a <= item && item <= b));
+}
+
+let arr = [5, 3, 8, 1];
+
+let filtered = filterRange(arr, 1, 4);
+
+console.log( filtered ); // 3,1 (відфільтровані значення)
+
+console.log( arr ); // 5,3,8,1 (не змінюється)*/
+
+// task 3
+
+/*function filterRangeInPlace(arr, a, b) {
+
+    for (let i = 0; i < arr.length; i++) {
+        let val = arr[i];
+
+        if (val < a || val > b) {
+            arr.splice(i, 1);
+            i--;
+        }
+    }
+}
+
+let arr = [5, 3, 8, 1];
+
+filterRangeInPlace(arr, 1, 4);
+
+console.log( arr );*/
+
