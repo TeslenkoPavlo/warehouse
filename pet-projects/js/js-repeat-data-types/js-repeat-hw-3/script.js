@@ -198,26 +198,26 @@ for (const item of arr) {
     }
 }*/
 
-let books = [
-    {
-        title: 'book_1__',
-        pageCount: 100,
-        authors: [{author: 'author_1'}],
-        genres: [{genre: 'genre_1'}]
-    },
-    {
-        title: 'book_2__',
-        pageCount: 200,
-        authors: [{author: 'author_2'}],
-        genres: [{genre: 'genre_2'}]
-    },
-    {
-        title: 'book_3',
-        pageCount: 300,
-        authors: [{author: 'author_3'}],
-        genres: [{genre: 'genre_3'}]
-    }
-];
+// let books = [
+//     {
+//         title: 'book_1__',
+//         pageCount: 100,
+//         authors: [{author: 'author_1'}],
+//         genres: [{genre: 'genre_1'}]
+//     },
+//     {
+//         title: 'book_2__',
+//         pageCount: 200,
+//         authors: [{author: 'author_2'}],
+//         genres: [{genre: 'genre_2'}, {genre: 'genre_1'}]
+//     },
+//     {
+//         title: 'book_3',
+//         pageCount: 300,
+//         authors: [{author: 'author_3'}, {author: 'author_3'}],
+//         genres: [{genre: 'genre_3'}, {genre: 'genre_2'}]
+//     }
+// ];
 
 // let largestBook = books[0];
 // for (let i = 1; i < books.length; i++) {
@@ -228,16 +228,145 @@ let books = [
 //
 // console.log(largestBook);
 
-let longestTitle = books[0];
-let booksTitles = [];
+// let moreGenres = 0;
+// let arrGenres = [];
+//
+// for (let i = 0; i < books.length; i++) {
+//     if (books[i].genres.length > moreGenres) {
+//         moreGenres = books[i].genres.length;
+//         arrGenres = [books[i]];
+//     } else if (books[i].genres.length === moreGenres) {
+//         arrGenres.push(books[i]);
+//     }
+// }
+//
+// console.log(arrGenres);
 
-for (let i = 1; i < books.length; i++) {
-    if (books[i].title.length > longestTitle.title.length) {
-        longestTitle = books[i];
-        booksTitles = [books[i]];
-    } else if (books[i].title.length === longestTitle.title.length) {
-        booksTitles.push(books[i]);
+// let longestTitle = 0;
+// let booksTitles = [];
+//
+// for (let i = 0; i < books.length; i++) {
+//     if (books[i].title.length > longestTitle) {
+//         longestTitle = books[i].title.length;
+//         booksTitles = [books[i]];
+//     } else if (books[i].title.length === longestTitle) {
+//         booksTitles.push(books[i]);
+//     }
+// }
+//
+// console.log(booksTitles);
+
+/*let authors = [];
+
+for (let i = 0; i < books.length; i++) {
+    // if (books[i].authors.length === 2) {
+    //     authors.push(books[i]);
+    // }
+    if (books[i].authors.length === 1) {
+        authors.push(books[i]);
     }
 }
 
-console.log(booksTitles);
+console.log(authors);*/
+
+/*let arr = [];
+
+for (let i = 0; i < 100; i++) {
+    if (i % 2 === 0) {
+        arr.push(i);
+    }
+}
+console.log(arr);*/
+
+/*let arr = [];
+
+for (let i = 0; i < 100; i++) {
+    if (i % 2 !== 0) {
+        arr.push(i);
+    }
+}
+
+console.log(arr);*/
+
+/*let arr = [];
+
+for (let i = 0; i < 20; i++) {
+    arr.push( Math.floor( Math.random() * 10 ) );
+}
+
+console.log(arr);*/
+
+/*let arr = [];
+
+for (let i = 0; i < 20; i++) {
+    arr.push( Math.floor (Math.random() * (732 - 8 + 1) ) + 8);
+}
+
+console.log(arr);*/
+
+/*
+let arr = [1, 2, 3, 4, 5, 6, 7, 8, 9, 10];
+
+for (let i = 2; i < arr.length; i += 3) {
+    if (arr[i] % 2 === 0) {
+        console.log(arr[i]);
+    }
+}
+*/
+
+/*
+let arr = [1, 2, 3, 4, 5, 6, 7, 8, 9, 10];
+let newArr = [];
+
+for (let i = 2; i < arr.length; i += 3) {
+    if (arr[i] % 2 === 0) {
+        console.log(arr[i]);
+        newArr.push(arr[i]);
+    }
+}
+console.log(newArr);
+*/
+
+/*
+let arr = [ 1, 2, 3, 5, 7, 9, 56, 8, 67 ];
+
+for (let i = 0; i < arr.length - 1; i++) {
+    if (arr[i + 1] % 2 === 0) {
+        console.log(arr[i]);
+    }
+}
+*/
+
+/*let arr = [100,250,50,168,120,345,188];
+
+let sum = 0;
+for (const num of arr) {
+    sum += num;
+}
+
+console.log( +( sum / arr.length ).toFixed(2) );*/
+
+/*let arr = [];
+
+for (let i = 0; i < 10; i++) {
+    arr.push( Math.floor(Math.random() * 10) );
+}
+
+let newArr = [];
+for (let item of arr) {
+    newArr.push( item * 5 );
+}
+
+console.log(arr);
+console.log(newArr);*/
+
+/*let arr = ['1', '2', '3', 4, 5, true, false, undefined, null];
+
+let numArr = [];
+for (const item of arr) {
+    if (Number.isFinite(item)) {
+        numArr.push(item);
+    }
+}
+
+console.log(numArr);*/
