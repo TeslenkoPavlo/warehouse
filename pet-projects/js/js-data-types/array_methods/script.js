@@ -612,3 +612,130 @@ filterRangeInPlace(arr, 1, 4);
 
 console.log( arr );*/
 
+/*let arr = [5, 2, 1, -10, 8];
+
+arr.sort( (a, b) => b - a );
+
+console.log(arr);*/
+
+/*function copySorted(arr) {
+    let arr_2 = [];
+
+    for (const item of arr) {
+        arr_2.push(item);
+    }
+
+    return arr_2.sort( (a, b) => a.localeCompare(b) );
+}*/
+
+/*function copySorted(arr) {
+    return arr.slice().sort();
+}
+
+let arr = ["HTML", "JavaScript", "CSS"];
+
+let sorted = copySorted(arr);
+
+console.log( sorted );
+console.log( arr );*/
+
+/*let ivan = { name: "Іван", age: 25 };
+let petro = { name: "Петро", age: 30 };
+let mariya = { name: "Марія", age: 28 };
+
+let users = [ ivan, petro, mariya ];
+
+/!*let names = [];
+for (let user of users) {
+    names.push( user.name );
+}*!/
+
+let names = users.map(item => item.name);
+
+console.log(names);*/
+
+/*let ivan = { name: "Іван", surname: "Іванко", id: 1 };
+let petro = { name: "Петро", surname: "Петренко", id: 2 };
+let mariya = { name: "Марія", surname: "Мрійко", id: 3 };
+
+let users = [ ivan, petro, mariya ];
+
+let usersMapped = users.map(user => ({
+    fullName: `${user.name} ${user.surname}`,
+    id: user.id
+}));
+
+// for (let user of users) {
+// //     usersMapped.push({
+// //         fullName: `${user.name} ${user.surname}`,
+// //         id: user.id
+// //     });
+// // }
+
+console.log(usersMapped[0].id);
+console.log(usersMapped[0].fullName);*/
+
+/*function sortByAge(arr) {
+    return arr.sort( (a, b) => a.age - b.age );
+}
+
+let ivan = { name: "Іван", age: 25 };
+let petro = { name: "Петро", age: 30 };
+let mariya = { name: "Марія", age: 28 };
+
+let arr = [ petro, ivan, mariya ];
+
+console.log(sortByAge(arr));
+
+console.log( arr[0].name );
+console.log( arr[1].name );
+console.log( arr[2].name );*/
+
+/*function shuffle(array) {
+    return array.sort( () => Math.random() - 0.5 );
+}
+
+let arr = [1, 2, 3];
+
+console.log( shuffle(arr) );
+console.log( shuffle(arr) );
+console.log( shuffle(arr) );*/
+
+/*function getAverageAge(users) {
+    let sum = 0;
+    for (let user of users) {
+        sum += user.age;
+    }
+    return sum / users.length;
+}*/
+
+/*function getAverageAge(users) {
+    return users.reduce( (prev, user) => prev + user.age, 0) / users.length;
+}*/
+
+/*let john = { name: "John", age: 25 };
+let pete = { name: "Pete", age: 30 };
+let mary = { name: "Mary", age: 29 };
+
+let arr = [ john, pete, mary ];
+
+console.log( getAverageAge(arr) ); // (25 + 30 + 29) / 3 = 28*/
+
+/*function unique(arr) {
+    let strings = [];
+
+    for (let string of arr) {
+        if(!strings.includes(string)) {
+            strings.push(string);
+        }
+    }
+
+    return strings;
+}
+
+let strings = ["Привіт", "Світ", "Привіт", "Світ",
+    "Привіт", "Привіт", "Світ", "Світ", ":-O"
+];
+
+console.log( unique(strings) ); // Привіт, Світ, :-O*/
+
