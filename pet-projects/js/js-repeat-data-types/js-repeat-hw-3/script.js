@@ -370,3 +370,84 @@ for (const item of arr) {
 }
 
 console.log(numArr);*/
+
+/*let usersWithId = [
+    {id: 1, name: 'vasya', age: 31, status: false},
+    {id: 2, name: 'petya', age: 30, status: true},
+    {id: 3, name: 'kolya', age: 29, status: true},
+    {id: 4, name: 'olya', age: 28, status: false}
+];
+
+let citiesWithId = [
+    {user_id: 3, country: 'USA', city: 'Portland'},
+    {user_id: 1, country: 'Ukraine', city: 'Ternopil'},
+    {user_id: 2, country: 'Poland', city: 'Krakow'},
+    {user_id: 4, country: 'USA', city: 'Miami'}
+];
+
+let newArr = [];
+for (let i = 0; i < usersWithId.length; i++) {
+    for (let j = 0; j < citiesWithId.length; j++) {
+        if (usersWithId[i].id === citiesWithId[j].user_id) {
+            newArr.push({
+                id: usersWithId[i].id,
+                name: usersWithId[i].name,
+                age: usersWithId[i].age,
+                status: usersWithId[i].status,
+                address: {
+                    user_id: citiesWithId[j].user_id,
+                    country: citiesWithId[j].country,
+                    city: citiesWithId[j].city
+                }
+            });
+        }
+    }
+}
+
+console.log(newArr);*/
+
+/*
+let arr = [1, 2, 3, 4, 5, 6, 7, 8, 9, 10];
+
+for (const item of arr) {
+    if (item % 2 === 0) {
+        console.log(item);
+    }
+}
+*/
+
+/*let arr = [1, 2, 3, 4, 5, 6, 7, 8, 9, 10];
+let newArr = [];
+
+for (const item of arr) {
+    newArr.push(item);
+}
+console.log(newArr);*/
+
+/*let arr = ['a', 'b', 'c'];
+
+let str = '';
+for (let i = 0; i < arr.length; i++) {
+    str += arr[i];
+}
+console.log(str);*/
+
+/*
+let arr = ['a', 'b', 'c'];
+
+let i = 0;
+let str = '';
+while (i < arr.length) {
+    str += arr[i];
+    i++;
+}
+console.log(str);
+*/
+
+/*let arr = ['a', 'b', 'c'];
+
+let str = '';
+for (const item of arr) {
+    str += item;
+}
+console.log(str);*/
