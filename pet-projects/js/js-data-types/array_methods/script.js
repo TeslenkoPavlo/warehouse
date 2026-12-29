@@ -739,3 +739,19 @@ let strings = ["Привіт", "Світ", "Привіт", "Світ",
 
 console.log( unique(strings) ); // Привіт, Світ, :-O*/
 
+/*function groupById(arr) {
+    return arr.reduce( (obj, value) => {
+        obj[value.id] = value;
+        return obj;
+    }, {});
+}
+
+let users = [
+    {id: 'іван', name: "Іван Іванко", age: 20},
+    {id: 'ганна', name: "Ганна Іванко", age: 24},
+    {id: 'петро', name: "Петро Петренко", age: 31},
+];
+
+let usersById = groupById(users);
+
+console.log(usersById);*/
